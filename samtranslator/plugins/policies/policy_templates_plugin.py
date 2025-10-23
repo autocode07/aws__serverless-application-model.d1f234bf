@@ -5,7 +5,7 @@ from samtranslator.policy_template_processor.exceptions import InsufficientParam
 from samtranslator.model.intrinsics import is_intrinsic_if, is_intrinsic_no_value
 
 
-class PolicyTemplatesForResourcePlugin(BasePlugin):
+class PolicyTemplatesForResourcePlugin():
     """
     Use this plugin to allow the usage of Policy Templates in `Policies` section of AWS::Serverless::Function or
     AWS::Serverless::StateMachine resource.
